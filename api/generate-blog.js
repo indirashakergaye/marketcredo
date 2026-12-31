@@ -23,7 +23,7 @@ module.exports = async (req, res) => {
   if (!topic) return res.status(400).json({ error: 'topic required' });
 
   const system = [
-    'You are a content writer for Market Credo, a SEBI-registered technical analysis institute in',
+    'You are a content writer for Market Credo, a technical analysis institute in',
     'Bhopal (trainer: Atish Shakergaye, SEBI Reg. INH000006086, 20+ years experience).',
     'Write factual, SEBI-compliant educational content for Indian stock-market learners.',
     'NEVER promise guaranteed returns or profits; no buy/sell tips. Use Indian market context',

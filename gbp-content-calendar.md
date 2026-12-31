@@ -9,7 +9,7 @@ NAP source of truth: Market Credo · Plot No 83, Shrinivas Tower, M.P. Nagar Zon
 ## WEEK 1
 
 **Mon — Post 1 · Welcome / Courses** — *Button: Call now*
-> 📊 Learn the language of the market at Market Credo — Bhopal's SEBI-registered technical analysis institute at MP Nagar Zone II. Led by Atish Shakergaye (SEBI INH000006086, 20+ years), we teach you to read charts and build your own strategy — no tips, no signals. Beginner & advanced courses. Book a FREE 2-day demo: +91-9993906449.
+> 📊 Learn the language of the market at Market Credo — Bhopal's technical analysis institute at MP Nagar Zone II. Led by Atish Shakergaye, a SEBI Registered Research Analyst (INH000006086, 20+ years), we teach you to read charts and build your own strategy — no tips, no signals. Beginner & advanced courses. Book a FREE 2-day demo: +91-9993906449.
 
 **Thu — Post 2 · Free Demo** — *Button: Learn more*
 > 🎓 New to the stock market? Start with our FREE 2-Day Demo Class. Experience live chart reading with a SEBI-registered analyst — zero cost, zero commitment. Small batches of 8–10 students. WhatsApp +91-9993906449 to book.
