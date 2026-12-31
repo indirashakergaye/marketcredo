@@ -401,7 +401,7 @@ WhatsApp: +91-9993906449
 
 ### Post 4 — Testimonial
 ```
-Real student, real results 💯
+Student review 💯
 
 "The live chart reading sessions are incredible. Atish Sir shows you patterns forming in real time."
 — Neha Mishra, Teacher, Sehore

@@ -13,6 +13,8 @@
       "permanent": true
     },
     { "source": "/atish-shakergaye", "destination": "/about", "permanent": true },
+    { "source": "/testimonials", "destination": "/about", "permanent": true },
+    { "source": "/testimonials.html", "destination": "/about", "permanent": true },
     { "source": "/blog/nifty-weekly-outlook", "destination": "/blog/how-to-read-nifty-weekly-chart", "permanent": true }
   ],
   "headers": [

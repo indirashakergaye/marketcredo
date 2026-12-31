@@ -13,6 +13,7 @@
 const EXCLUDE = new Set([
   'crm.html', 'blog-studio.html', 'og-generator.html', 'blog-template.html',
   'market_credo_bloomberg.html', 'chips-variants-preview.html', 'mobile.html',
+  'testimonials.html', // unpublished — redirects to /about
   'thank-you.html', 'privacy.html', 'terms.html', '404.html',
   'head-shoulders-pattern-guide.html', 'rsi-better-entry-points.html', 'top-5-candlestick-patterns.html',
   'chartboard.html', // INDEX-01: noindexed while empty — remove once 10+ approved charts are live
